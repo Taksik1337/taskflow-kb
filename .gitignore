@@ -1,0 +1,4 @@
+﻿node_modules/
+bookstack-page.json
+*.log
+.env

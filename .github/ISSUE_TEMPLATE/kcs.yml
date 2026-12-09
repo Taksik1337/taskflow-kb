@@ -1,0 +1,40 @@
+﻿name: Статья KCS
+description: Проблема, причина и решение для базы знаний
+title: "[KB] "
+labels: ["knowledge-base"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Проблема
+      description: Что наблюдалось, шаги воспроизведения, окружение
+    validations:
+      required: true
+  - type: textarea
+    id: cause
+    attributes:
+      label: Причина
+      description: Корневая причина
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Решение
+      description: Пошаговая инструкция
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Ссылки
+      description: Issue, коммиты, документация
+    validations:
+      required: false
+  - type: input
+    id: labels
+    attributes:
+      label: Метки
+      description: Через запятую
+    validations:
+      required: false

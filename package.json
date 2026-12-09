@@ -1,0 +1,13 @@
+{
+  "name": "taskflow-kb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Синхронизация GitHub Issues с BookStack по методологии KCS",
+  "scripts": {
+    "sync": "node scripts/issue-to-bookstack.js"
+  },
+  "dependencies": {
+    "marked": "^14.1.3"
+  }
+}
